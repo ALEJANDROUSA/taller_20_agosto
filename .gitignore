@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.vscode/
+
+# Haskell
+dist/
+dist-newstyle/
+.stack-work/
+
+# OS
+.DS_Store
+Thumbs.db
